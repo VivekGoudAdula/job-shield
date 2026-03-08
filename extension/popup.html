@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobShield</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="logo-circle">
+                <svg width="20" height="20" viewBox="0 0 128 128" fill="none">
+                    <path d="M64 16 L24 32 V64 C24 92 64 112 64 112 C64 112 104 92 104 64 V32 L64 16 Z" fill="white"
+                        fill-opacity="0.9" />
+                </svg>
+            </div>
+            <h1>JobShield</h1>
+            <span class="badge">AI-Powered</span>
+        </div>
+
+        <p class="description">Detect fraudulent job postings instantly using our advanced AI analysis engine.</p>
+
+        <!-- Action Button -->
+        <button id="scan" class="scan-button">
+            <span id="btn-text">Analyze This Page</span>
+            <div id="loader" class="loading-spinner"></div>
+        </button>
+
+        <!-- Results Section (Hidden by default) -->
+        <div id="results-area" class="results-area">
+            <div class="status-badge" id="status-container">
+                <div id="st-icon"></div>
+                <span id="st-text">Analyzing...</span>
+            </div>
+
+            <div class="risk-container">
+                <div class="risk-label">
+                    <span>Scam Probability</span>
+                    <span id="risk-percentage">0%</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+                <p id="risk-description" class="risk-text"></p>
+            </div>
+        </div>
+
+        <div class="footer">
+            Powered by JobShield AI Engine v2.0
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
